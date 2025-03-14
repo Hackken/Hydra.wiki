@@ -1,7 +1,7 @@
 Welcome to the Hydra wiki!
 
 
-![Diagram](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuSh8JCiGJ2Z9ICt9pSd9pSd9pSd9pSd9pSd9AStDuSh8JCiGJ2Z9ICt9pSd9pSd9pSd9pSd9)
+![Diagram](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuNBAJrBGjLDmpCbCJbMmKl18pSd9X_2u75BpKe1A0000)
 
 
 [plantuml]
